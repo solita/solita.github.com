@@ -25,13 +25,13 @@ jobs:
       contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v6.0.2
+        uses: actions/checkout@v7.0.1
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.306.0 # uses version from .ruby-version file by default
+        uses: ruby/setup-ruby@v1.345.0 # uses version from .ruby-version file by default
       - name: setup babashka
-        uses: DeLaGuardo/setup-clojure@13.6.0
+        uses: DeLaGuardo/setup-clojure@13.7.0
         with:
-          bb: latest
+          bb: 1.13.230
       - name: generate authors data
         run: bb authors.clj
       - name: Setup Pages
@@ -67,4 +67,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5.0.0
+        uses: actions/deploy-pages@v5.0.1
