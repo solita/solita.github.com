@@ -74,7 +74,7 @@ or in the Actions run logs that show which actions are being invoked (to see eg 
 #### Tips and tricks
 
 - `./docker/destroy.sh` -> Delete image
-- `./docker/troubleshoot.sh` -> Open bash to container without starting jekyl and compass
+- `./docker/troubleshoot.sh` -> Open bash to container without starting jekyll
 
 ### Option B: Running a Vagrant virtual machine
 
@@ -93,7 +93,7 @@ or in the Actions run logs that show which actions are being invoked (to see eg 
 ### Option C: Running with local Ruby installation
 
 1. Navigate to your working directory and make sure you are running a comatible version of Ruby with `ruby -v`
-2. `gem install bundler -v 2.4.22`
+2. `gem install bundler`
 3. `bundle install`
 4. `bundle exec jekyll serve --watch`
 5. The blog should now be live at [localhost:4000](http://localhost:4000)

@@ -27,7 +27,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6.0.2
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.306.0 # uses version from .ruby-version file by default
+        uses: ruby/setup-ruby@v1.345.0 # uses version from .ruby-version file by default
       - name: setup babashka
         uses: DeLaGuardo/setup-clojure@13.6.0
         with:
@@ -40,7 +40,6 @@ jobs:
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: |
-          gem install bundler -v 2.4.22
           bundle install
           bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

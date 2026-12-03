@@ -1,14 +1,12 @@
-# Following the version used by the GH action
-# (https://github.com/actions/jekyll-build-pages/blob/main/Dockerfile)
-FROM ruby:2.7.4
+# Keep the Ruby version in sync with .ruby-version
+FROM ruby:3.3.14-bookworm@sha256:e2bd2e75c5543d79ce392526f3b53ebae08d7004449771fac54d4303ab1ec22d
 
 RUN mkdir /solita-blag
 WORKDIR /solita-blag
 VOLUME /solita-blag
 
-ENV LANG C.UTF-8
+ENV LANG=C.UTF-8
 
-RUN gem install bundler -v 2.4.22
 ADD Gemfile /solita-blag
 ADD Gemfile.lock /solita-blag
 RUN bundle install
