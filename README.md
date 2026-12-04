@@ -118,23 +118,9 @@ and [zizmor's audits](https://docs.zizmor.sh/audits/) for the security rationale
 - `./docker/destroy.sh` -> Delete image
 - `./docker/troubleshoot.sh` -> Open bash to container without starting jekyll
 
-### Option B: Running a Vagrant virtual machine
+### Option B: Running with local Ruby installation
 
-1. Install Vagrant
-2. Install Virtualbox
-3. Run `cd vagrant`
-4. Run `vagrant up blag`
-5. Wait patiently as the ruby goodness is downloaded and configured
-6. The blog should now be live at [localhost:4444](http://localhost:4444)
-
-#### Tips and tricks
-
-- If anything goes wrong, good luck. `vagrant ssh blag` and try figure it out.
-- When you're done you might want to shutdown the virtual machine. `vagrant destroy` or something like that.
-
-### Option C: Running with local Ruby installation
-
-1. Navigate to your working directory and make sure you are running a comatible version of Ruby with `ruby -v`
+1. Navigate to your working directory and make sure you are running the version of Ruby listed in `.ruby-version`. Check it with `ruby -v`
 2. `gem install bundler`
 3. `bundle install`
 4. `bundle exec jekyll serve --watch`
@@ -142,5 +128,5 @@ and [zizmor's audits](https://docs.zizmor.sh/audits/) for the security rationale
 
 #### Tips and tricks
 
-- It's highly recommended to use a Ruby version manager like [rvm](https://rvm.io) or [rbenv](https://github.com/rbenv/rbenv).
-- For maximum compatibility, use the same version of Ruby as [GitHub pages is using](https://pages.github.com/versions/).
+- It's highly recommended to use a Ruby version manager like [rvm](https://rvm.io) or [rbenv](https://github.com/rbenv/rbenv). Both can install the version from `.ruby-version`: `rbenv install` or `rvm install $(cat .ruby-version)`.
+- `.ruby-version` is the source of truth for the Ruby version. The GitHub workflow reads it automatically; when upgrading Ruby, also update the base image tag in the `Dockerfile` to match.
