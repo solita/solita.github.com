@@ -1,5 +1,5 @@
 # Keep the Ruby version in sync with .ruby-version
-FROM ruby:3.3.14-bookworm@sha256:e2bd2e75c5543d79ce392526f3b53ebae08d7004449771fac54d4303ab1ec22d
+FROM ruby:4.0.10-bookworm@sha256:a74fe73b00b18a1d329486025f4753d4f4b051fa763b8e08a3d0da9d81f26080
 
 RUN mkdir /solita-blag
 WORKDIR /solita-blag
