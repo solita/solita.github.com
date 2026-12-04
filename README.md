@@ -56,10 +56,52 @@ printf("Hello, {{foo}}", foo)
 
 ## Understanding how the deploy works
 
-There are no workflows in this repo for the deploy - Github has builtin Jekyll based workflows
-as part of the Github Pages support. You can learn more about it at
-https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll
-or in the Actions run logs that show which actions are being invoked (to see eg Jekyll and Ruby versions involved).
+[`.github/workflows/jekyll.yml`](.github/workflows/jekyll.yml) builds the site on
+pull requests and pushes to `master`. Only builds on `master` upload a Pages
+artifact and deploy it to the `github-pages` environment. A manual run on `master`
+can also deploy. Deployment uses the Pages token and OIDC permissions; build jobs
+only have read access to repository contents.
+
+Pull requests also run [Rule Keeper](.github/workflows/rule-keeper.yml) and the
+[GitHub Actions security check](.github/workflows/actions-security.yml).
+
+### Maintaining GitHub Actions
+
+- Pin actions to full commit SHAs, keeping the release version in a trailing
+  comment. [Dependabot](.github/dependabot.yml) opens grouped weekly update PRs;
+  review upstream changes before merging them. Pinning prevents tag retargeting,
+  but does not make an action or its downloaded dependencies trustworthy.
+- Keep token permissions explicit and job-scoped. Do not persist checkout
+  credentials or run untrusted PR code with write permissions, secrets, or
+  `pull_request_target`.
+- Pass expression values to shell scripts through environment variables, not
+  inline expression expansion. Quote shell variables.
+- The zizmor check runs on every PR, including forks, and fails on findings.
+  It uses ordinary CI output rather than SARIF uploads so it needs no
+  `security-events: write` permission. The pinned action selects its default
+  zizmor release; updating the action also updates that default.
+- To run the offline audit locally with [uv](https://docs.astral.sh/uv/):
+
+  ```sh
+  uvx zizmor==1.33.1 --offline --strict-collection .github
+  ```
+
+Repository administrators should also configure the following settings (workflow
+files cannot enforce them):
+
+1. Under **Settings → Actions → General**, default workflow permissions to read
+   only and disable **Allow GitHub Actions to create and approve pull requests**.
+2. Require the `build`, `test`, and `zizmor` checks before merging into `master`.
+   Avoid path filters on required checks, which can leave checks pending.
+3. Restrict deployments in the `github-pages` environment to `master`.
+4. Require full-length action SHA pins in the repository or organization Actions
+   policy where supported. If restricting allowed actions, include the actions
+   in these workflows and their transitive action dependencies.
+5. Consider a `CODEOWNERS` rule for `.github/` and require code-owner review,
+   using a real maintainer team rather than a placeholder.
+
+See [GitHub's secure-use reference](https://docs.github.com/en/actions/reference/security/secure-use)
+and [zizmor's audits](https://docs.zizmor.sh/audits/) for the security rationale.
 
 ## Running the site locally
 
