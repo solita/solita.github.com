@@ -68,7 +68,7 @@ Pull requests also run [Rule Keeper](.github/workflows/rule-keeper.yml) and the
 ### Maintaining GitHub Actions
 
 - Pin actions to full commit SHAs, keeping the release version in a trailing
-  comment. [Dependabot](.github/dependabot.yml) opens grouped weekly update PRs;
+  comment. [Dependabot](.github/dependabot.yml) opens grouped monthly action update PRs;
   review upstream changes before merging them. Pinning prevents tag retargeting,
   but does not make an action or its downloaded dependencies trustworthy.
 - Keep token permissions explicit and job-scoped. Do not persist checkout
