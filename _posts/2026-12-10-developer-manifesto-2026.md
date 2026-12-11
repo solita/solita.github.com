@@ -5,6 +5,10 @@ author: juholei
 excerpt: Developer Manifesto is a long-time Solita tradition&#58; a document created by developers for developers telling what we value about our work, what we think is important, how we want to work, and what we expect from others in our work. This blog post details the newest release, Developer Manifesto 2026.
 tags:
   - Culture
+  - Solita
+  - Software development
+  - AI
+  - Best practices
 
 ---
 
