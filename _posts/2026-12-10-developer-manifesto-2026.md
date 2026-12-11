@@ -12,7 +12,7 @@ Developer Manifesto is a long-time Solita tradition: a document created by devel
 
 ## What Developer Manifesto is
 
-The manifesto follows loosely the format of Agile Manifesto. This means that the main points, four cornerstones of the Developer Manifesto, are high level statements where we compare two things and declare which one of those has more value in our opinion. This does not mean that the other one doesn't have any value in it though: we just value the first one higher.
+The manifesto loosely follows the format of Agile Manifesto. This means that the main points, four cornerstones of the Developer Manifesto, are high-level statements where we compare two things and declare which one of those has more value in our opinion. This does not mean that the other one doesn't have any value in it though: we just value the first one higher.
 
 Each cornerstone is followed by principles related to it that expand upon that topic and make it more tangible. These are statements following the structure “We expect…” / “We hope…” and then further details what the principle means.
 
@@ -24,7 +24,7 @@ Developer Manifesto is in some ways bold and courageous: it should challenge us 
 
 Generative AI and large language models have shaken up the whole software development industry in recent years. Despite this, AI is not mentioned in the Manifesto. This was a deliberate choice discussed with the group working on the manifesto update and everyone agreed. This does not mean the Manifesto doesn’t consider things related to AI. The new principles are partly created to provide guidance on this topic. It’s just that they also apply to a lot of other things.
 
-Developer Manifesto is mostly about people. Nothing that was previously included in the Manifesto is invalidated by AI. Things that were already there also apply to AI. In my opinion, this validates that we have been able to craft a timeless document with the past updates. Whatever AI specific things we would add now would only get outdated quickly. AI might have almost completely changed how we do things, but the cornerstones define what we value and should do, and those have not changed. In the end, they might have become even more important in the AI age. On the other hand, if the Manifesto explicitly included things related to AI, it's likely the 2026 version would have become outdated before 2026 has ended. 
+Developer Manifesto is mostly about people. Nothing that was previously included in the Manifesto is invalidated by AI. Things that were already there also apply to AI. In my opinion, this validates that we have been able to craft a timeless document with the past updates. Whatever AI-specific things we would add now would only get outdated quickly. AI might have almost completely changed how we do things, but the cornerstones define what we value and should do, and those have not changed. In the end, they might have become even more important in the AI age. On the other hand, if the Manifesto explicitly included things related to AI, it's likely the 2026 version would have become outdated before 2026 has ended.
 
 ## The Cornerstones
 
@@ -42,7 +42,7 @@ Example principle: **We expect you to communicate with your client.** Tell them 
 
 The second cornerstone is about your expertise. You should be willing and excited to learn new things. When you encounter a technical problem in your work, you should research what the best solution is in your current situation. Ask questions and learn also what your client needs and why.
 
-One important thing here is also to remember the structure of the Manifesto. Learning & growth is important, but the other thing also matters: all of us need some comfort zone at times. The principle doesn't mean that we should never be in our comfort zone. What it means instead is that if we never leave from there, at some point learning and growth stops happening. It can be quite a personal thing to figure out what is the correct mix of these things.
+One important thing here is also to remember the structure of the Manifesto. Learning & growth is important, but the other thing also matters: all of us need some comfort zone at times. The principle doesn't mean that we should never be in our comfort zone. What it means instead is that if we never leave it, at some point learning and growth stops happening. It can be quite a personal thing to figure out what is the correct mix of these things.
 
 Example principle: **We expect and value quality.** You want to produce the best possible quality. That drives you to learn new things and to grow as a developer.
 
@@ -64,7 +64,7 @@ Example principle: **We expect you to tend to the quality of your project.** Mak
 
 Early in the update process we had a thought: Manifesto is from developers to developers, so it would be natural to use developer tools for it. ”Master data” for Developer Manifesto now lives in an internally accessible git repository. Previous versions were added there so we can use git diff to see what has changed between each version, both in the past updates as well as this new one.
 
-To see what parts of the Manifesto needed updates, we held a survey open to all our developers. There they could vote on every item of the Manifesto whether they agreed with the statement, were neutral towards it, or disagreed with it, and if they wanted, they could also leave comments on each of them. Parts that got a significant amount of 🤷 / 👎🏻  votes were recognized as needing some kind of update. Open comments and “finger on the pulse” were used for figuring out what the issue was and how it should be fixed. General level open comments were used for recognizing things that should be considered as new additions or otherwise general changes to the Manifesto.
+To see what parts of the Manifesto needed updates, we held a survey open to all our developers. There they could vote on every item of the Manifesto whether they agreed with the statement, were neutral towards it, or disagreed with it, and if they wanted, they could also leave comments on each of them. Parts that got a significant amount of 🤷 / 👎🏻 votes were recognized as needing some kind of update. Open comments and “finger on the pulse” were used for figuring out what the issue was and how it should be fixed. General-level open comments were used for recognizing things that should be considered as new additions or otherwise general changes to the Manifesto.
 
 New additions and changes based on the feedback were then workshopped with a group of developers to find the correct wording and tone of voice to convey the message in the best possible way. One important theme in the update was that multiple principles were reworded to further highlight the importance of collaboration. This emphasized the message that was always there by making it clearer.
 
@@ -72,6 +72,10 @@ Two new principles were added in the update:
 
 * **We hope that you guide your client towards sustainable solutions.** Design sustainable software. Monitor resource usage metrics and optimize resource-intensive operations.
 * **We expect you to know your tools.** Learn what your tools do and how to use them. Know what they are good for and what are their limitations. Understand what they produce.
+
+The thinking behind these was that sustainability is becoming an increasingly important angle in the solutions we build, but clients may not know what it means or think to ask for it. As software professionals, it is one more angle to consider and bring up to our clients. The topic has many sides to consider, but this principle should give you a tangible starting point.
+
+Understanding how our tools work applies to everything we use, be it editors, IDEs, debuggers, CLI tools, frameworks, or libraries. This does not mean we should read each line of their code, but rather learn and understand what they are used for and why. This topic has become more important than ever because of the rise of AI tools. As professionals, we should understand how LLMs and related tools work, so that we can use them to meet the required level of quality. We need to know when we can trust something and when we cannot, and when utilizing LLMs or agentic tools makes sense and when something else is a better solution. Working with client materials also requires us to understand which tools we may use and which we may not because of data retention and transfer policies or other contractual clauses.
 
 ## Conclusion
 
