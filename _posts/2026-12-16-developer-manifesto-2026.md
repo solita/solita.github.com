@@ -36,7 +36,7 @@ The four cornerstones upon which our manifesto is built are presented in this se
 
 [![Client & end user perspective are more important than fine-tuning technical details](/img/developer-manifesto-2026/client_and_end_user_perspective.png)](/img/developer-manifesto-2026/client_and_end_user_perspective.png)
 
-The first cornerstone we have presents what truly matters: working software that does what the client needs in a way that helps the end users in the best possible fashion. This does not mean that technical details do not matter, but instead that technology itself is not the main thing but what it can do for clients and users.
+The first cornerstone we have presents what truly matters: working software that does what the client needs in a way that helps the end users in the best possible fashion. This does not mean that technical details do not matter, but instead that technology itself is not the main thing but what it can do for our clients and users.
 
 It's also worth remembering the fact that most often our clients' personnel involved in projects are not technical. They provide expertise on their domain to us. This means that we need to understand their perspective to achieve what they need, utilizing the best technologies for the job. As our expertise is technology and how to develop software, we then need to bring that to the table through communication. They often can't prioritize things like taking care of technical debt, dependency updates, and how to run software development processes smoothly. So we need to understand their perspective and combine that with our insight of professional software development practices.
 
